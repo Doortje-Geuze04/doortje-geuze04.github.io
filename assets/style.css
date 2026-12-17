@@ -270,6 +270,9 @@ a.beat:hover text {
     margin-inline: -4rem;
   }
 }
+.post-body figure > img + img {
+  margin-top: 0.5rem;
+}
 .post-body figcaption {
   color: var(--muted);
   font-size: 0.875rem;
